@@ -1,0 +1,6 @@
+/* css/custom.css */
+body { font-family: 'Inter', Arial, sans-serif; }
+.card-hero { background: linear-gradient(90deg,#06b6d4,#7c3aed); color:#fff; }
+.table img { border-radius:6px; }
+.news-card { transition: transform .15s ease; }
+.news-card:hover { transform: translateY(-6px); box-shadow: 0 10px 30px rgba(0,0,0,0.08); }
